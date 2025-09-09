@@ -1,0 +1,15 @@
+artifact_uri: file:///content/Practica/mlflow/568786323053391264/d777e440a9e54fffb756f2b7ee68f0cf/artifacts
+end_time: 1757447328042
+entry_point_name: ''
+experiment_id: '568786323053391264'
+lifecycle_stage: active
+run_id: d777e440a9e54fffb756f2b7ee68f0cf
+run_name: wistful-shrew-301
+run_uuid: d777e440a9e54fffb756f2b7ee68f0cf
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757447324443
+status: 3
+tags: []
+user_id: root

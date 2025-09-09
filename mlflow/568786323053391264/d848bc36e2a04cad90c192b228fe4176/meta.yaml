@@ -1,0 +1,15 @@
+artifact_uri: file:///content/Practica/mlflow/568786323053391264/d848bc36e2a04cad90c192b228fe4176/artifacts
+end_time: 1757447368807
+entry_point_name: ''
+experiment_id: '568786323053391264'
+lifecycle_stage: active
+run_id: d848bc36e2a04cad90c192b228fe4176
+run_name: worried-hen-299
+run_uuid: d848bc36e2a04cad90c192b228fe4176
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757447360042
+status: 3
+tags: []
+user_id: root

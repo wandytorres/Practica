@@ -1,0 +1,15 @@
+artifact_uri: file:///content/Practica/mlflow/503419504471427867/afae8243f3c246d1ab95c54f67a020cf/artifacts
+end_time: 1757447475089
+entry_point_name: ''
+experiment_id: '503419504471427867'
+lifecycle_stage: active
+run_id: afae8243f3c246d1ab95c54f67a020cf
+run_name: magnificent-doe-906
+run_uuid: afae8243f3c246d1ab95c54f67a020cf
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757447463290
+status: 3
+tags: []
+user_id: root

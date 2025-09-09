@@ -1,0 +1,12 @@
+artifact_path: lda_model
+flavors:
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.3.1
+mlflow_version: 2.19.0
+model_size_bytes: 99589
+model_uuid: 382955a636974cacb1f8fde9dee36338
+run_id: d848bc36e2a04cad90c192b228fe4176
+utc_time_created: '2025-09-09 19:49:20.054566'
